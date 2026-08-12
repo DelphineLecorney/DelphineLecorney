@@ -2,9 +2,10 @@
 
 <h1>💫 Bonjour, je suis Delphine</h1>
 
-Développeuse passionnée et curieuse, j’aime concevoir des solutions élégantes, comprendre en profondeur les architectures logicielles et apprendre de nouvelles technologies pour aller toujours plus loin.
+Développeuse .NET orientée architecture et qualité de code.
+Mon approche, décortiquer la logique applicative, comprendre ce qui se passe sous le capot et concevoir des solutions robustes. 
 
-Au fil de ma formation d’Architecte Logiciel, j’ai réalisé plusieurs projets qui m’ont permis de travailler avec des technologies modernes, d’améliorer mes bonnes pratiques et de renforcer ma rigueur technique. Dans ma démarche d'apprentissage, j'utilise notamment l'IA comme un tuteur, je décortique le code produit ligne par ligne et questionne chaque concept pour consolider ce que j'ai appris.
+J'utilise l'IA comme un tuteur d'apprentissage au quotidien, je questionne le code produit ligne par ligne pour consolider mes acquis et garantir la sécurité des architectures.
 
 Je suis aujourd’hui à la recherche d’une opportunité professionnelle stimulante, où je pourrais continuer à apprendre, contribuer à des projets ambitieux et évoluer dans un environnement collaboratif.
 Je m’intéresse particulièrement à Microsoft Azure, au cloud, et aux LLMs, domaines dans lesquels je me forme activement.
@@ -58,16 +59,9 @@ Je m’intéresse particulièrement à Microsoft Azure, au cloud, et aux LLMs, d
 Merci d’avoir pris le temps de visiter mon profil GitHub.
 Au plaisir de collaborer avec des esprits créatifs et passionnés.
 
-<br>
+### 📫 Me contacter
 
-<i>N'hésitez pas à découvrir mes projets ou à me contacter :</i>
-
-## 📫 [LinkedIn](https://be.linkedin.com/in/delphine-lecorney)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://be.linkedin.com/in/delphine-lecorney)
 
 <br>
-
-<a href="LICENSE">
-  <img src="https://img.shields.io/badge/License-MIT-green.svg"/>
-</a>
-
 </div>
