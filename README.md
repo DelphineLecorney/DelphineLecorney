@@ -26,8 +26,23 @@ Je m’intéresse particulièrement à Microsoft Azure, au cloud, et aux LLMs, d
         <em>Un univers ou une plateforme interactive dédiée aux passionnés de jeux vidéo, regroupant des fonctionnalités de gestion de contenu gaming.</em>
       </td>
     </tr>
+    <tr>
+      <td align="center" valign="top" width="33%">
+        <a href="https://github.com/DelphineLecorney/CvInsight"><strong>CvInsight </strong></a> (repo privé)
+        <br><br>
+        <em>Assistant RH intelligent utilisant l'architecture RAG, Semantic Kernel (.NET) et Ollama en local pour analyser, découper et interroger des fichiers PDF de CV en Clean Architecture. <br>
+          Projet privé pour le moment, consultable lors d'un entretien.</em>
+      </td>
+      <td align="center" valign="top" width="50%">
+        <a href="https://github.com/DelphineLecorney/GitHubContributorInsights"><strong>GitHubContributorInsights </strong></a> (repo privé)
+        <br><br>
+        <em>Application qui analyse les contributeurs d'un dépôt GitHub et affiche leurs statistiques sous forme de graphiques.<br>
+        Projet privé pour le moment, consultable lors d'un entretien.</em>
+      </td>
+    </tr>
   </tbody>
 </table>
+
 
 ---
 
