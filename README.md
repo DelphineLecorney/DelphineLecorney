@@ -9,37 +9,6 @@ J'utilise l'IA comme un tuteur d'apprentissage au quotidien, je questionne le co
 
 <br>
 
-<table>
-  <tbody>
-    <tr>
-      <td align="center" valign="top" width="50%">
-        <a href=""><strong>SmartDesk AI</strong></a>
-        <br><br>
-        <em>Plateforme de support client multi-tenant offrant un espace isolé par entreprise. Un copilote IA catégorise et priorise les tickets à la création, de manière asynchrone pour ne jamais bloquer l'agent.</em>
-      </td>
-      <td align="center" valign="top" width="50%">
-        <a href=""><strong>Gameverse</strong></a>
-        <br><br>
-        <em>Un univers ou une plateforme interactive dédiée aux passionnés de jeux vidéo, regroupant des fonctionnalités de gestion de contenu gaming.</em>
-      </td>
-    </tr>
-    <tr>
-      <td align="center" valign="top" width="33%">
-        <a href=""><strong>CvInsight </strong></a> (repo privé)
-        <br><br>
-        <em>Assistant RH intelligent utilisant l'architecture RAG, Semantic Kernel (.NET) et Ollama en local pour analyser, découper et interroger des fichiers PDF de CV en Clean Architecture. <br>
-          Projet privé pour le moment, consultable lors d'un entretien.</em>
-      </td>
-      <td align="center" valign="top" width="50%">
-        <a href=""><strong>GitHubContributorInsights </strong></a> (repo privé)
-        <br><br>
-        <em>Application qui analyse les contributeurs d'un dépôt GitHub et affiche leurs statistiques sous forme de graphiques.<br>
-        Projet privé pour le moment, consultable lors d'un entretien.</em>
-      </td>
-    </tr>
-  </tbody>
-</table>
-
 
 ---
 
@@ -68,12 +37,4 @@ J'utilise l'IA comme un tuteur d'apprentissage au quotidien, je questionne le co
 
 <h3>Merci de votre visite ! 👋</h3>
 
-Merci d’avoir pris le temps de visiter mon profil GitHub.
-Au plaisir de collaborer avec des esprits créatifs et passionnés.
-
-### 📫 Me contacter
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://be.linkedin.com/in/delphine-lecorney)
-
-<br>
 </div>
