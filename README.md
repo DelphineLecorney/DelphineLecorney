@@ -7,34 +7,31 @@ Mon approche, décortiquer la logique applicative, comprendre ce qui se passe so
 
 J'utilise l'IA comme un tuteur d'apprentissage au quotidien, je questionne le code produit ligne par ligne pour consolider mes acquis et garantir la sécurité des architectures.
 
-Je suis aujourd’hui à la recherche d’une opportunité professionnelle stimulante, où je pourrais continuer à apprendre, contribuer à des projets ambitieux et évoluer dans un environnement collaboratif.
-Je m’intéresse particulièrement à Microsoft Azure, au cloud, et aux LLMs, domaines dans lesquels je me forme activement.
-
 <br>
 
 <table>
   <tbody>
     <tr>
       <td align="center" valign="top" width="50%">
-        <a href="https://github.com/DelphineLecorney/smartdesk-ai"><strong>SmartDesk AI</strong></a>
+        <a href=""><strong>SmartDesk AI</strong></a>
         <br><br>
         <em>Plateforme de support client multi-tenant offrant un espace isolé par entreprise. Un copilote IA catégorise et priorise les tickets à la création, de manière asynchrone pour ne jamais bloquer l'agent.</em>
       </td>
       <td align="center" valign="top" width="50%">
-        <a href="https://github.com/DelphineLecorney/GameVerse"><strong>Gameverse</strong></a>
+        <a href=""><strong>Gameverse</strong></a>
         <br><br>
         <em>Un univers ou une plateforme interactive dédiée aux passionnés de jeux vidéo, regroupant des fonctionnalités de gestion de contenu gaming.</em>
       </td>
     </tr>
     <tr>
       <td align="center" valign="top" width="33%">
-        <a href="https://github.com/DelphineLecorney/CvInsight"><strong>CvInsight </strong></a> (repo privé)
+        <a href=""><strong>CvInsight </strong></a> (repo privé)
         <br><br>
         <em>Assistant RH intelligent utilisant l'architecture RAG, Semantic Kernel (.NET) et Ollama en local pour analyser, découper et interroger des fichiers PDF de CV en Clean Architecture. <br>
           Projet privé pour le moment, consultable lors d'un entretien.</em>
       </td>
       <td align="center" valign="top" width="50%">
-        <a href="https://github.com/DelphineLecorney/GitHubContributorInsights"><strong>GitHubContributorInsights </strong></a> (repo privé)
+        <a href=""><strong>GitHubContributorInsights </strong></a> (repo privé)
         <br><br>
         <em>Application qui analyse les contributeurs d'un dépôt GitHub et affiche leurs statistiques sous forme de graphiques.<br>
         Projet privé pour le moment, consultable lors d'un entretien.</em>
